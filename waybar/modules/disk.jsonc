@@ -1,0 +1,10 @@
+{
+  "disk": {
+    "interval": 30,
+    "format": " {percentage_used}%",
+    "path": "/",
+    "tooltip-format": "Disk: {used} / {total} ({percentage_used}%)\nFree: {free}",
+    "on-click": "omarchy-launch-or-focus-tui btop",
+    "on-click-right": "baobab",
+  },
+}

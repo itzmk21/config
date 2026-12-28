@@ -1,0 +1,9 @@
+{
+  "custom/weather": {
+    "format": "{}°",
+    "tooltip": true,
+    "interval": 300,
+    "exec": "wttrbar --nerd --location leicester",
+    "return-type": "json",
+  },
+}

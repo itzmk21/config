@@ -1,0 +1,5 @@
+gui:
+  sidePanelWidth: 0.1
+git:
+  diffRenderers:
+    - command: delta --dark --paging=never --features=side-by-side

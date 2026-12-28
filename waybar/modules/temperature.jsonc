@@ -1,0 +1,12 @@
+{
+  "temperature": {
+    "thermal-zone": 2,
+    "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
+    "format": " {temperatureC}°C",
+    "critical-threshold": 70,
+    "format-critical": " {temperatureC}°C",
+    "tooltip-format": "CPU Temp: {temperatureC}°C",
+    "on-click": "omarchy-launch-or-focus-tui btop",
+    "interval": 5,
+  },
+}

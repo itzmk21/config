@@ -1,0 +1,14 @@
+{
+  "custom/dockhand": {
+    "exec": "/home/mk/Projects/scripts/dockhand.sh --status",
+    "on-click": "/home/mk/Projects/scripts/dockhand.sh --toggle",
+    "exec-on-event": true,
+    "format": "{icon}",
+    "format-icons": {
+      "on": "",
+      "off": ""
+    },
+    "interval": 300,
+    "return-type": "json"
+  }
+}

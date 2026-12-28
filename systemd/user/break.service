@@ -1,0 +1,7 @@
+[Unit]
+Description=Screen Break
+
+[Service]
+Type=oneshot
+ExecStart=notify-send "Break for 20 secs!"
+

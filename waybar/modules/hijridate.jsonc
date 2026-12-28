@@ -1,0 +1,7 @@
+{
+  "custom/hijridate": {
+    "exec": "/home/mk/Projects/scripts/hijridate.py",
+    "interval": 1200,
+    "return-type": "json",
+  },
+}

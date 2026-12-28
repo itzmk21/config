@@ -1,0 +1,14 @@
+{
+  "custom/tailscale": {
+    "exec": "/home/mk/Projects/scripts/tailscale.sh --status",
+    "on-click": "/home/mk/Projects/scripts/tailscale.sh --toggle",
+    "exec-on-event": true,
+    "format": "{icon}",
+    "format-icons": {
+      "on": "󰒍",
+      "off": "󰒎"
+    },
+    "interval": 300,
+    "return-type": "json",
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "memory": {
+    "format": "  {used:0.2f}G",
+    "tooltip-format": "  {used:0.2f}G |   {swapUsed:0.2f}G",
+    "on-click": "omarchy-launch-or-focus-tui btop",
+    "interval": 10,
+  },
+}

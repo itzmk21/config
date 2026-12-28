@@ -1,0 +1,7 @@
+{
+  "custom/prayer": {
+    "exec": "/home/mk/Projects/scripts/prayer.py",
+    "interval": 1200,
+    "return-type": "json",
+  },
+}

@@ -1,0 +1,9 @@
+{
+  "custom/backup-status": {
+    "exec": "/home/mk/Projects/scripts/backup-status.sh",
+    "on-click": "/home/mk/Projects/scripts/backup.sh",
+    "exec-on-event": true,
+    "interval": 3,
+    "return-type": "json",
+  },
+}

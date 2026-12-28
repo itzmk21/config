@@ -1,0 +1,218 @@
+@import "../omarchy/current/theme/waybar.css";
+
+@define-color bg @background;
+@define-color fg @foreground;
+
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  min-height: 0;
+}
+
+tooltip {
+  background: @bg;
+  border-radius: 20px;
+  border: 1px solid;
+}
+
+tooltip label {
+  color: @fg;
+  padding: 1px;
+}
+
+window#waybar {
+  background-color: transparent;
+  transition-property: background-color;
+  transition-duration: 0.5s;
+  margin: 10px;
+}
+
+window#waybar.hidden {
+  opacity: 0.2;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+  background: transparent;
+  margin: 2px;
+  margin-bottom: 0px;
+}
+
+.modules-center {
+  margin-right: 35px;
+}
+
+#workspaces {
+  background-color: @bg;
+  margin: 2px 4px;
+  padding: 0 5px;
+  border-radius: 20px;
+}
+
+#workspaces button {
+  color: @fg;
+  margin: 4px 2px;
+  padding: 0 5px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+#workspaces button:hover {
+  background-color: @bg;
+  color: @fg;
+}
+
+#workspaces button.empty {
+  opacity: 0.3;
+}
+
+#workspaces button.active,
+#workspaces button.visible {
+  background-color: @fg;
+  color: @bg;
+  min-width: 30px;
+  background-size: 400% 400%;
+  opacity: 0.5;
+}
+
+#workspaces button.active {
+  opacity: 1;
+}
+
+#workspaces button.active:hover {
+  background-color: @bg;
+  color: @fg;
+}
+
+#workspaces button.urgent {
+  color: #ff0000;
+  background-color: #f9e2af;
+}
+
+#tray,
+#window,
+#cava,
+#mpris,
+#cpu,
+#memory,
+#battery,
+#network,
+#custom-tailscale,
+#custom-backup-status,
+#custom-dockhand,
+#temperature,
+#bluetooth,
+#pulseaudio,
+#custom-omarchy,
+#custom-weather,
+#custom-update,
+#custom-updatespacman,
+#custom-cava,
+#custom-calendar,
+#custom-netspeed,
+#custom-gpu,
+#clock,
+#custom-hijridate,
+#tray-expander,
+#disk,
+#power-profiles-daemon,
+#custom-prayer,
+#idle_inhibitor {
+  background-color: @bg;
+  color: @fg;
+  margin: 2px;
+  padding: 0 15px;
+  border-radius: 20px;
+  padding: 2px 15px;
+}
+
+#custom-omarchy {
+  color: @fg;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+#window {
+  margin: 2px 4px;
+}
+
+#custom-update,
+#custom-updatespacman {
+  color: @fg;
+}
+
+#cava {
+  color: @fg;
+  padding: 0 12px;
+}
+
+#tray-expander {
+  padding: 0 5px;
+}
+
+#custom-expand-icon {
+  color: @fg;
+  margin-left: 8px;
+}
+
+#cpu:hover,
+#memory:hover,
+#temperature:hover,
+#bluetooth:hover,
+#network:hover,
+box:hover > #custom-tailscale,
+box:hover > #custom-dockhand,
+box:hover > #custom-backup-status,
+#pulseaudio:hover,
+#battery:hover,
+#clock:hover,
+box:hover > #custom-hijridate,
+box:hover > #custom-weather,
+#disk:hover,
+#window:hover,
+#power-profiles-daemon:hover,
+box:hover > #custom-prayer,
+#idle_inhibitor:hover {
+  background-color: @fg;
+  color: @bg;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+#disk.warning {
+  color: #f9e2af;
+}
+
+#disk.critical {
+  color: #f38ba8;
+  animation-name: blink;
+  animation-duration: 0.5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+#temperature.critical {
+  color: #f38ba8;
+  background-color: rgba(243, 139, 168, 0.2);
+}
+
+@keyframes blink {
+  to {
+    background-color: @fg;
+    color: #f38ba8;
+  }
+}
+
+#custom-voxtype {
+  min-width: 12px;
+  margin: 0 0 0 7.5px;
+}
+
+#custom-voxtype.recording {
+  color: #a55555;
+}

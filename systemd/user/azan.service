@@ -1,0 +1,6 @@
+[Unit]
+Description=Azan script
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python /home/mk/Projects/azan/azan.py

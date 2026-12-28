@@ -1,0 +1,6 @@
+[Unit]
+Description=Backup script
+
+[Service]
+Type=oneshot
+ExecStart=bash /home/mk/Projects/scripts/backup.sh

@@ -1,0 +1,6 @@
+{
+  "hyprland/window": {
+    "format": "<span> {title}</span>",
+    "max-length": 60,
+  },
+}

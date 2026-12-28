@@ -1,0 +1,8 @@
+{
+  "clock": {
+    "format": "{:L%a %d %b | %I:%M:%S %p}",
+    "tooltip": false,
+    "interval": 1,
+    "on-click": "omarchy-launch-or-focus-tui calcure",
+  },
+}

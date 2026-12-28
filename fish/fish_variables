@@ -1,0 +1,5 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export PNPM_HOME:/home/mk/\x2elocal/share/pnpm
+SETUVAR __fish_initialized:4300
+SETUVAR fish_user_paths:/home/mk/\x2elocal/share/pnpm

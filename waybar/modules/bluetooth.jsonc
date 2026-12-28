@@ -1,0 +1,12 @@
+{
+  "bluetooth": {
+    "format": "",
+    "format-disabled": "󰂲 Disabled",
+    "format-connected-battery": "󰂱 {icon} {device_battery_percentage}%",
+    // "format-connected-battery": "󰂱 {device_alias} {icon} {device_battery_percentage}%",
+    "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+    "format-no-controller": "",
+    "tooltip-format": "Devices connected: {num_connections}",
+    "on-click": "omarchy-launch-bluetooth",
+  },
+}
